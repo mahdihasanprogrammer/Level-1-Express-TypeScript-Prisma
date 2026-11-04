@@ -1,9 +1,17 @@
 node_modules
 /src/generated/prisma
-.env
 
 # Prisma AI Skills
 .claude/
 .windsurf/
 .agents/
 skills-lock.json
+
+# Environment variables & secrets (added by GitHub Guardian)
+*.env
+!.env.example
+!.env.sample
+.envrc
+.venv/
+venv/
+config.bat
